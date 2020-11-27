@@ -1,4 +1,4 @@
-Obyektlər, obyekt yönümlü proqramlaşdırma (OOP) dilinin əsas elementləridir. Adlandıra biləcəyimiz və təsvir edə biləcəyimiz hər şey obyektdir. 
+``Obyektlər, obyekt yönümlü proqramlaşdırma (OOP) dilinin əsas elementləridir. Adlandıra biləcəyimiz və təsvir edə biləcəyimiz hər şey obyektdir. 
 OOP dörd hissədən ibarətdir:
 1.	Sinif(class)
 2.	Obyekt(object)
