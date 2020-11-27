@@ -7,7 +7,7 @@ OOP dörd hissədən ibarətdir:
 
 Class lardan istifadə edərək yeni obyekt yaratmaq mümkündür.
 
-# ENCAPSULATİON
+ENCAPSULATİON
 OOP-nin ilk prinsipidir. Bunun vasitəsilə istifadəçi üçün lazımsız olan detaylar gizlədilir. Məsələn, kitab class -mız var. Biz bilirik ki, kitab sayca çoxdur, lakin hər bir kitabın ortaq cəhətləri də var, biz bu cəhətləri class daxilində property lər vasitəsilə  göstəririk:
 FIELD – class içərisində yer tutur, class ın özəlliklərini bildirmək üçün istifadə olunur. public string name; public int page;
 PROPERTY – public string name {get; set;}, private int page { get; set;} 
@@ -43,7 +43,7 @@ C # -da sahələri və metodları bir sinifdən digərinə miras almaq mümkünd
 Hər hansısa bir sinifdən miras almaq üçün : istifadə olunur.
 Kodun təkrar istifadə edilməsinin qarşısını alır: yeni bir sinif yaratdığımız zaman mövcud bir sinifin sahələrini və metodlarını yenidən istifadə etmək mümkün olur.
 Əgər miras almanın qarşısını almaq istəyiriksə sealed açar sözündən istifadə olunur.
-# Polymorphism (çoxsahəli)
+Polymorphism (çoxsahəli)
 Polimorphizm — bir obyektin müxtəlif şəkillərdə istifadə edilə biləcəyini göstərən OOP prinsipidir. 
 public class Books{
 ...
@@ -71,7 +71,7 @@ Statik polimorphizm metod və operatorların artıq yüklənməsi (overloading) 
 Dinamik polimorphizm overriding olaraq bilinir və həmçinin runtime (proses zamanı) polymorphism də adlanır. Burada eyni method həm base class’da(əsas), həm də derived(törəmə) class’da çağrıla bilər.
 Overloding və overridingin fərqi ondadır ki, overloadingdə eyni method eyni class’ın içində müxtəlif parametrlərlə işlənə bilir, overriding də isə eyni method base və derived class’larda istifadə olunur.
 
-# Abstraction (mücərrədlik)
+Abstraction (mücərrədlik)
 Bir sıra detalları gizlətmək və yalnız istifadəçi üçün lazımlı məlumatları göstərmək üçün istifadə edilən xüsusiyyətdir. Başqa sözlə desək, burada yalnız istifadəçi ona lazım olan məlumatları görə bilir. Məsələn, e-manat ödəniş terminalında hər kəs özünə lazım olan xidməti istifadə edir, burda insanlara prosesin necə getdiyi maraqlı deyil.  
 C# da abstraction abstract class’ların köməyi ilə yaranır. Abastract class’lar “abstract ” açar sözü vasitəsi ilə təyin olunur.
 Abstraction’la encapsulation bir-birinə çox bənzəyir lakin onlar fərqlidirlər. Abstraction’da prosesin arxa hissəsi gizlədilir (yəni e-manatın necə işlədiyi), encapsulation da isə ümumiyyətlə məlumatlar gizlədilir.
